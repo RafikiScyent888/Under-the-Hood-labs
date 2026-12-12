@@ -42,13 +42,16 @@ painted pixels, on a desk and on a phone, at rest and with a link hovered. The
 order is marked by a number in words as well as by position, and the list is an
 ordered list so a screen reader announces it as one.
 
-An easier-reading toggle is **not** on this page yet: the owner is adding it
-across every site that lacks one in a single pass, once the build is finished.
+Easier reading (12 December 2026): the button at the top of the page switches
+to a plainer font with more room between letters, words and lines. It comes
+from `cwp-easier-reading.js`, the same file on every site that lacked one, and
+is kept under `cwp-easier-reading`, the key the test banks and the hub use, so
+it stays on across pages and sites.
 
 ## Files
 
-**What the site needs to run:** `index.html` — one self-contained page, no
-scripts, no build step.
+**What the site needs to run:** `index.html` — one page, no build step — and
+`cwp-easier-reading.js`, the Easier reading button it loads.
 
 **Not needed to run the site:** `verify/page.mjs` and this README.
 
